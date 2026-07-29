@@ -23,16 +23,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<!-- ============================================================
-  GOOGLE ANALYTICS 4 — REPLACE "G-XXXXXXXXXX" BELOW (in BOTH places)
-  with your own GA4 Measurement ID.
-============================================================= -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B6Z12H1Q97"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){ dataLayer.push(arguments); }
   gtag('js', new Date());
-  gtag('config', 'G-XXXXXXXXXX');
+  gtag('config', 'G-B6Z12H1Q97');
 </script>
 
 <style>
@@ -85,7 +82,8 @@
   }
   #splash .splash-rp{
     font-family:'Archivo',sans-serif; font-weight:800;
-    font-size:56px; color:#fff; letter-spacing:-2px;
+    font-size:clamp(28px, 9vw, 44px); color:#fff; letter-spacing:0px;
+    padding:0 24px; text-align:center; white-space:nowrap;
     animation:splash-pop .9s cubic-bezier(.34,1.56,.64,1) forwards;
   }
   @keyframes splash-out{ to{ opacity:0; } }
@@ -377,7 +375,7 @@
 <body>
 
   <!-- Splash -->
-  <div id="splash"><div class="splash-rp">RP</div></div>
+  <div id="splash"><div class="splash-rp">RPSPLAYBOOK</div></div>
 
   <div class="mist-bg" id="mistBg"></div>
 
