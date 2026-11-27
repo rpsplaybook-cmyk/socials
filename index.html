@@ -8,7 +8,7 @@
 
 <!-- Open Graph / Social preview -->
 <meta property="og:title" content="Ray | Fragrance Content">
-<meta property="og:description" content="Fragrance content creator. Exclusive deals on Beauty House & Perfumeonline.ca.">
+<meta property="og:description" content="Fragrance content creator. Exclusive deals on Beauty House. DecantHub.com launching early 2027.">
 <meta property="og:image" content="https://ugc.production.linktr.ee/15142f5c-f930-43b8-9b70-1c3a22752f68_RI3PErYGBanX5i64dFPj7tDk-ClKCBpyjPL7B-PkC90E2youH0wMhRRaDTTFYx3iW88ZRQbT-s900-c-k-c0x00ffffff-no-rj.jpeg">
 <meta property="og:url" content="https://rpsplaybook.com">
 <meta property="og:type" content="website">
@@ -35,7 +35,7 @@
 <style>
   /* ===== THEME VARIABLES ===== */
   :root{
-    --panel-bg:rgba(238,240,241,0.90);
+    --panel-bg:rgba(247,245,242,0.94);
     --tile:rgba(255,255,255,0.72);
     --tile-solid:#ffffff;
     --tile-border:rgba(255,255,255,0.9);
@@ -43,7 +43,7 @@
     --ink-soft:#6c6c70;
     --shadow:0 1px 2px rgba(0,0,0,0.06), 0 6px 16px -8px rgba(0,0,0,0.12);
     --toast-bg:#111113;
-    --page-bg:#c7ccd1;
+    --page-bg:#e9e3dc;
   }
   :root[data-theme="dark"]{
     --panel-bg:rgba(20,20,24,0.92);
@@ -194,7 +194,7 @@
   }
   .bio{
     color:var(--ink); font-size:16px; font-weight:600;
-    margin:0 0 6px;
+    margin:0 0 14px;
     opacity:0; animation:fade-up .5s ease .25s forwards;
     transition:color .4s ease;
   }
@@ -317,6 +317,43 @@
   .copy-email-btn:hover{ background:rgba(0,0,0,0.12); transform:translateY(-50%) scale(1.06); }
   [data-theme="dark"] .copy-email-btn{ background:rgba(255,255,255,0.1); }
 
+
+  :root:not([data-theme="dark"]) .link-card:not(.featured){ background:#fff; border:1px solid #eaeaea; }
+
+  /* ===== FEATURED HERO CARD (DecantHub) — card matches the image's aspect ratio, so the whole image shows and text scales with the card ===== */
+  .link-card.featured{
+    display:flex; align-items:center; aspect-ratio:2752 / 1536; padding:0; margin-bottom:8px; text-align:left;
+    container-type:inline-size;
+    background:#d6b198 url('decanthub-hero.jpg') center / 100% 100% no-repeat;
+    color:#111; border:1px solid rgba(0,0,0,0.12);
+    box-shadow:0 0 0 1px rgba(255,255,255,0.5), 0 10px 24px -8px rgba(0,0,0,0.35);
+  }
+  .link-card.featured::after{ display:none; }
+  .hero-body{ position:relative; z-index:2; padding:0 0 0 6cqw; }
+  .hero-wordmark{ display:block; width:40cqw; height:auto; }
+  .hero-sub{
+    margin-top:3.5cqw; white-space:nowrap; font-size:2.75cqw; line-height:1.3; letter-spacing:.02em;
+    color:#2a2018; font-weight:600;
+  }
+  .hero-btn{
+    display:inline-block; margin-top:4.5cqw; padding:3cqw 4cqw; background:#111; color:#fff;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:2.6cqw; font-weight:600; letter-spacing:.2em; text-transform:uppercase; white-space:nowrap;
+  }
+  .link-card.featured .shine-bar{ background:linear-gradient(120deg, transparent, rgba(255,255,255,0.12), rgba(255,255,255,0.4), rgba(255,255,255,0.12), transparent); }
+
+  .link-icon .bh-logo{ height:22px; width:auto; display:block; }
+  [data-theme="dark"] .link-icon .bh-logo{ filter:invert(1); }
+
+  /* Dark theme: new photoshoot, light text */
+  :root[data-theme="dark"] .link-card.featured{
+    background:#2a1f18 url('decanthub-hero-dark.jpg') center / 100% 100% no-repeat;
+    border-color:rgba(255,255,255,0.14);
+  }
+  :root[data-theme="dark"] .link-card.featured .hero-wordmark{ filter:invert(1); }
+  :root[data-theme="dark"] .link-card.featured .hero-sub{ color:#f0e3cf; }
+  :root[data-theme="dark"] .link-card.featured .hero-btn{ background:#fff; color:#111; }
+
   /* ===== ANIMATIONS ===== */
   @keyframes fade-up{
     from{ opacity:0; transform:translateY(10px); }
@@ -397,7 +434,7 @@
     </div>
 
     <h1>Ray</h1>
-    <p class="bio">Fragrance Content</p>
+    <p class="bio">Helping you find your next signature scent</p>
 
     <div class="socials">
       <a class="social-btn" href="https://www.tiktok.com/@rpsplaybook" target="_blank" rel="noopener" aria-label="TikTok">
@@ -413,21 +450,21 @@
 
     <div class="links" id="linksList">
 
-      <a class="link-card" href="https://beautyhouse.com/ray" target="_blank" rel="noopener" data-name="Beauty House" data-tooltip="beautyhouse.com/ray">
+      <a class="link-card featured" href="https://decanthub.com" target="_blank" rel="noopener" data-name="DecantHub" data-tooltip="decanthub.com">
         <span class="shine-clip"><span class="shine-bar"></span></span>
-        <div class="link-icon">B</div>
-        <div class="link-text">
-          <div class="link-title">Beauty House</div>
-          <div class="link-subtitle">Use Code: RAY (5% OFF)</div>
+        <div class="hero-body">
+          <img class="hero-wordmark" src="decanthub-wordmark.png" alt="DecantHub">
+          <div class="hero-sub">Launching Early 2027</div>
+          <span class="hero-btn">Join the waitlist &rarr;</span>
         </div>
       </a>
 
-      <a class="link-card" href="https://perfumeonline.ca/froukndr" target="_blank" rel="noopener" data-name="Perfumeonline.ca" data-tooltip="perfumeonline.ca/froukndr">
+      <a class="link-card" href="https://beautyhouse.com/ray" target="_blank" rel="noopener" data-name="Beauty House" data-tooltip="beautyhouse.com/ray">
         <span class="shine-clip"><span class="shine-bar"></span></span>
-        <div class="link-icon">P</div>
+        <div class="link-icon"><img class="bh-logo" src="beautyhouse-logo.png" alt=""></div>
         <div class="link-text">
-          <div class="link-title">Perfumeonline.ca</div>
-          <div class="link-subtitle">Use Code: RAY (5% OFF)</div>
+          <div class="link-title">Shop Beauty House</div>
+          <div class="link-subtitle">5% Off with Code: RAY</div>
         </div>
       </a>
 
@@ -553,6 +590,7 @@
     if(navigator.clipboard){ navigator.clipboard.writeText(email).then(() => showToast('Email copied!')); }
     logEvent('copy_link', email);
   });
+
 
   // ---- GA4 EVENT LOGGING ----
   function logEvent(eventName, value){
